@@ -1,0 +1,15 @@
+LIBRARYHUB - THREE REQUESTED FIXES
+
+1. Extract this ZIP into your existing Laravel project folder and allow files to merge/replace.
+2. Keep your existing .env file. Do not replace it.
+3. No database migration or reseeding is required.
+4. From the project folder run:
+   php artisan optimize:clear
+5. Refresh the browser with Ctrl + Shift + R.
+
+Changes:
+- Show/Hide password controls on sign-in, registration password, and confirmation fields.
+- Category names now open a category detail page listing its books.
+- Mark returned now uses a direct POST form (no JavaScript confirmation dependency), updates the loan and inventory in one transaction, and prevents duplicate inventory increases.
+
+The return action assumes the existing loans table and status values created by the project's migrations (Borrowed/Returned).
